@@ -23,9 +23,9 @@ struct ContentView: View {
     .foregroundColor(.gray)
     }
     
-        Text("VersiónMANUAL-HechasinIA")
-        .font(.headline)
-        .foregroundColor(.blue)
+    Text("VersiónMANUAL-HechasinIA")
+    .font(.headline)
+    .foregroundColor(.blue)
 
     .padding()
     }
